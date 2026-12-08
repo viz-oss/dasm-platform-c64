@@ -1,0 +1,5 @@
+; System functions
+
+; Exit to OS
+exit:
+  .raw 0x60

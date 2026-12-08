@@ -1,0 +1,3 @@
+; Assembler definitions
+
+.set LDA = 0xA9
